@@ -1,7 +1,9 @@
 # SO_WhiteBlack
+WINDOWS
 cd ~/SO_WhiteBlack/Windows -intră în folderul în care se află codul sursă pentru Windows.
 
 g++ -std=c++17 -Wall -Wextra -pthread main_windows.cpp -o main_windows.exe 
+
 
 g++ – compilatorul folosit pentru programul C++.
 -std=c++17 – stabilește versiunea C++17.
@@ -13,7 +15,16 @@ main_windows.cpp – fișierul sursă care trebuie compilat.
 ./main_windows.exe -pornește programul.
 
 nano main_windows.cpp
-nano main_linux.cpp -pentru afisarea codului
+
+LINUX
+cd ~/SO_WhiteBlack
+ls
+cd Linux
+ls -l
+nano main_linux.cpp
+g++ -std=c++17 -Wall -Wextra -pthread main_linux.cpp -o main_linux
+./main_linux
+
 
 TEST1:
 5
